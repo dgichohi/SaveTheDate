@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Save the Date!</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="py-5 text-center text-black">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Save the Date!</h1>
+            <p class="lead mb-0">Below is information regarding the Final exam and Final project</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="icon-box mb-3">
+                        <i class="bi bi-calendar2-event"></i>
+                        </div>
+
+                        <h2 class="h4 card-title">Final Exam</h2>
+                        <p class="card-text">
+                            <strong>Date:</strong> Wednesday, May 6th<br>
+                            <strong>Availability:</strong> 8:00 PM - 10:00 PM
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="icon-box mb-3">
+                        <i class="bi bi-exclamation-triangle-fill"></i>
+                        </div>
+
+                        <h2 class="h4 card-title">Final Project</h2>
+                        <p class="card-text">
+                            Create a Bootstrap based Course Visualization Tool 
+                            that showcasing undergraduate programs using cards.
+                        </p>
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="icon-box mb-3">
+                        <i class="bi bi-alarm"></i>
+                        </div>
+
+                        <h2 class="h4 card-title">Project Due Date</h2>
+                        <p class="card-text">
+                            <strong>Due:</strong> Monday, May 4th<br>
+                            <strong>Time:</strong> 11:59 PM
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="projectModalLabel">Final Project Core Content</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>
+                        The final project is a Course Visualization Tool representing 
+                        the undergraduate programs with requirements needed to be completed.
+                    </p>
+
+                    <ul>
+                        <li>Use Bootstrap cards to represent undergraduate programs.</li>
+                        <li>Display required courses for each program.</li>
+                        <li>Use a modal-button, flip cards, or another idea.</li>
+                        <li>Include a short quiz that recommends a program to the user if interested in the School of Applied & Creative Computing.</li>
+                    </ul>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
